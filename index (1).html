@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Techfest, IIT Bombay — An Aetherial Renaissance</title>
+<meta name="description" content="Techfest, IIT Bombay: Asia's largest science and technology festival. This year's theme, An Aetherial Renaissance, brings competitions, workshops and speaker sessions to campus this December.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,340;9..144,460;9..144,560&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="stars" aria-hidden="true"></canvas>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a href="#top" class="brand">Techfest <span>IIT Bombay</span></a>
+    <nav class="nav">
+      <a href="#theme">Theme</a>
+      <a href="#pillars">What's on</a>
+      <a href="#domains">Domains</a>
+      <a href="#schedule">Schedule</a>
+    </nav>
+    <a href="#register" class="btn btn-ghost">Register</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap">
+    <div class="hero-text">
+      <p class="kicker">Techfest 2026 · IIT Bombay · this December</p>
+      <h1>An Aetherial<br>Renaissance</h1>
+      <p class="hero-sub">For twenty-nine years, Techfest has been where a robotics team and a physicist share a hall, and a first-year student pitches beside a founder. This year it takes its name from an old idea made new — the aether, and a century that treated engineering as an art.</p>
+      <div class="hero-actions">
+        <a href="#register" class="btn btn-solid">Register for Techfest</a>
+        <a href="#schedule" class="btn btn-text">See the schedule</a>
+      </div>
+    </div>
+    <div class="hero-emblem" aria-hidden="true">
+      <svg viewBox="0 0 480 480" class="sphere">
+        <g class="sphere-spin">
+          <ellipse class="ring ring-1" cx="240" cy="240" rx="190" ry="190"/>
+          <ellipse class="ring ring-2" cx="240" cy="240" rx="190" ry="70" transform="rotate(15 240 240)"/>
+          <ellipse class="ring ring-3" cx="240" cy="240" rx="190" ry="70" transform="rotate(75 240 240)"/>
+          <ellipse class="ring ring-4" cx="240" cy="240" rx="130" ry="130" transform="rotate(40 240 240)"/>
+          <circle class="core" cx="240" cy="240" r="14"/>
+          <circle class="star s1" cx="90" cy="120" r="2.5"/>
+          <circle class="star s2" cx="410" cy="150" r="2"/>
+          <circle class="star s3" cx="70" cy="360" r="2"/>
+          <circle class="star s4" cx="400" cy="380" r="2.5"/>
+          <circle class="star s5" cx="240" cy="40" r="1.8"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+
+  <!-- NUMBERS FRIEZE -->
+  <section class="frieze wrap">
+    <div class="frieze-item">
+      <p class="frieze-num">29</p>
+      <p class="frieze-label">years running, since 1998</p>
+    </div>
+    <div class="frieze-item">
+      <p class="frieze-num">1.75L+</p>
+      <p class="frieze-label">people through the gates each edition</p>
+    </div>
+    <div class="frieze-item">
+      <p class="frieze-num">2,500+</p>
+      <p class="frieze-label">colleges represented, in India and abroad</p>
+    </div>
+    <div class="frieze-item">
+      <p class="frieze-num">₹1cr+</p>
+      <p class="frieze-label">combined prize pool this edition</p>
+    </div>
+  </section>
+
+  <!-- THEME -->
+  <section id="theme" class="theme wrap">
+    <div class="theme-copy">
+      <p class="kicker">The theme</p>
+      <h2>Two ideas that shouldn't fit together</h2>
+      <p>The aether is the substance early astronomers imagined filling the space between the stars — the medium that let light and gravity travel where nothing else could. The Renaissance is the century that decided art and engineering belonged to the same discipline, that a bridge and a fresco could be judged by the same eye.</p>
+      <p>An Aetherial Renaissance is what happens when that old certainty returns: technology built and judged as a craft worth admiring, not just a tool worth using. Three days where that idea gets tested — on stage, on the competition floor, and in the workshops in between.</p>
+    </div>
+    <svg class="theme-art" viewBox="0 0 400 480" aria-hidden="true">
+      <rect x="10" y="10" width="380" height="460" class="fresco-frame"/>
+      <path class="fresco-crack" d="M40 60 L120 140 L100 220 L180 260 L160 340 L230 400"/>
+      <path class="fresco-crack" d="M340 40 L280 130 L320 210 L260 300 L300 420"/>
+      <circle class="fresco-dot" cx="120" cy="140" r="3"/>
+      <circle class="fresco-dot" cx="180" cy="260" r="3"/>
+      <circle class="fresco-dot" cx="280" cy="130" r="3"/>
+      <circle class="fresco-dot" cx="260" cy="300" r="3"/>
+      <text x="200" y="450" text-anchor="middle" class="fresco-caption">MCMXCVIII — MMXXVI</text>
+    </svg>
+  </section>
+
+  <!-- PILLARS -->
+  <section id="pillars" class="pillars-section wrap">
+    <p class="kicker center">What's on</p>
+    <h2 class="center">Three days, three ways in</h2>
+    <div class="pillars">
+      <article class="panel panel-tall">
+        <h3>Compete</h3>
+        <p>Robotics, artificial intelligence, hackathons and case competitions, open to any student from any college, with a combined prize pool past ₹1 crore.</p>
+        <a href="#" class="panel-link">Browse competitions</a>
+      </article>
+      <article class="panel">
+        <h3>Learn</h3>
+        <p>25+ hands-on workshops across in-demand domains, taught by people who build for a living rather than lecture from slides.</p>
+        <a href="#" class="panel-link">Browse workshops</a>
+      </article>
+      <article class="panel">
+        <h3>Witness</h3>
+        <p>Keynotes and speaker sessions that have hosted ISRO's leadership, founders, and India's Chief of Defence Staff, alongside international exhibitions and night shows.</p>
+        <a href="#" class="panel-link">See speakers</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- DOMAINS -->
+  <section id="domains" class="domains">
+    <div class="wrap">
+      <p class="kicker">Across every discipline</p>
+      <h2>25+ domains, one campus</h2>
+    </div>
+    <div class="marquee" role="list">
+      <div class="marquee-track">
+        <span class="tag" role="listitem">Artificial intelligence</span>
+        <span class="tag" role="listitem">Robotics</span>
+        <span class="tag" role="listitem">Drones</span>
+        <span class="tag" role="listitem">Fintech</span>
+        <span class="tag" role="listitem">Case competitions</span>
+        <span class="tag" role="listitem">Deep learning</span>
+        <span class="tag" role="listitem">Space technology</span>
+        <span class="tag" role="listitem">Sustainability</span>
+        <span class="tag" role="listitem">Product design</span>
+        <span class="tag" role="listitem">Entrepreneurship</span>
+        <span class="tag" role="listitem">Blockchain</span>
+        <span class="tag" role="listitem">Cybersecurity</span>
+        <!-- duplicate set for seamless loop -->
+        <span class="tag" aria-hidden="true">Artificial intelligence</span>
+        <span class="tag" aria-hidden="true">Robotics</span>
+        <span class="tag" aria-hidden="true">Drones</span>
+        <span class="tag" aria-hidden="true">Fintech</span>
+        <span class="tag" aria-hidden="true">Case competitions</span>
+        <span class="tag" aria-hidden="true">Deep learning</span>
+        <span class="tag" aria-hidden="true">Space technology</span>
+        <span class="tag" aria-hidden="true">Sustainability</span>
+        <span class="tag" aria-hidden="true">Product design</span>
+        <span class="tag" aria-hidden="true">Entrepreneurship</span>
+        <span class="tag" aria-hidden="true">Blockchain</span>
+        <span class="tag" aria-hidden="true">Cybersecurity</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" class="schedule wrap">
+    <p class="kicker">The three days</p>
+    <h2>How Techfest unfolds</h2>
+    <div class="timeline">
+      <div class="timeline-item">
+        <p class="timeline-day">Day one</p>
+        <h3>The opening</h3>
+        <p>An inaugural ceremony and keynote lecture set the theme in motion, as exhibitions and early competition rounds open across campus.</p>
+      </div>
+      <div class="timeline-item">
+        <p class="timeline-day">Day two</p>
+        <h3>Full swing</h3>
+        <p>Competitions run through the day, workshops fill every hall, and the exhibitions draw their biggest crowds after dark.</p>
+      </div>
+      <div class="timeline-item">
+        <p class="timeline-day">Day three</p>
+        <h3>The finals</h3>
+        <p>Finals, closing speaker sessions and a night show close out the festival — until the same halls fill again next December.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER CTA -->
+  <section id="register" class="cta">
+    <div class="wrap cta-inner">
+      <h2>Registrations are open.</h2>
+      <p>Bring your team, or come alone and find one. Compete for one of the largest student prize pools in the country, and learn something you'll use long after December.</p>
+      <a href="#" class="btn btn-solid btn-large">Register now</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p>Techfest, IIT Bombay — organised by the student community of IIT Bombay.</p>
+    <div class="footer-links">
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
